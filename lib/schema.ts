@@ -11,7 +11,7 @@ export const orgLd = {
   slogan: "데이터와 타이밍으로 성장을 설계하다",
   email: site.email,
   telephone: site.phone,
-  address: { "@type": "PostalAddress", addressCountry: "KR", postalCode: "04781", addressRegion: "서울특별시", addressLocality: "성동구", streetAddress: site.streetAddress },
+  address: { "@type": "PostalAddress", addressCountry: "KR", postalCode: "04790", addressRegion: "서울특별시", addressLocality: "성동구", streetAddress: site.streetAddress },
   taxID: site.bizNumber,
   foundingDate: site.foundingDate,
   areaServed: { "@type": "Country", name: "대한민국" },

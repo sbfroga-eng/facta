@@ -144,7 +144,7 @@ export default function NavGlass() {
         <div className="menu">
           {MENU.map((m) => <ScrambleLink key={m.href} href={m.href} label={m.label} />)}
         </div>
-        <span className="tel">02-499-8508</span>
+        <span className="tel">02-2210-7812</span>
         <a href="#contact" className="pill lime" data-track="nav_cta"
           onClick={(e) => { e.preventDefault(); document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" }); }}>
           무료 진단 신청

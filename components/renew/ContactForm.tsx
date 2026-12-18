@@ -32,7 +32,7 @@ export default function ContactForm() {
       if (!res.ok) { setStatus("error"); setErrorMsg(json.error || "접수에 실패했습니다. 잠시 후 다시 시도해 주세요."); return; }
       setStatus("ok"); setOkNo(json.no || null); form.reset();
     } catch {
-      setStatus("error"); setErrorMsg("접수에 실패했습니다. 02-499-8508 로 연락 주세요.");
+      setStatus("error"); setErrorMsg("접수에 실패했습니다. 02-2210-7812 로 연락 주세요.");
     }
   }
 
@@ -46,7 +46,7 @@ export default function ContactForm() {
             <div className="r"><div className="k">MAIL</div><div className="v">{site.email}</div></div>
             <div className="r"><div className="k">OFFICE</div><div className="v">{site.address}</div></div>
           </div>
-          <a href="tel:0249908508" className="cb" data-track="contact_tel">바로 문의하기 →</a>
+          <a href="tel:0222107812" className="cb" data-track="contact_tel">바로 문의하기 →</a>
         </div>
         <form className="fm" onSubmit={onSubmit}>
           <input type="text" name="website" tabIndex={-1} autoComplete="off" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} aria-hidden="true" />
