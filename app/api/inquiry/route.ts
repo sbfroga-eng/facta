@@ -6,7 +6,7 @@ import { ipHash, referrerHost } from "@/lib/server/ctx";
 import { validateInquiry, isUuid } from "@/lib/server/pure.mjs";
 import { tooManyInquiries } from "@/lib/server/rate";
 
-const UNAVAILABLE = { error: "일시적으로 접수가 어렵습니다. 02-499-8508 로 연락 주세요." };
+const UNAVAILABLE = { error: "일시적으로 접수가 어렵습니다. 02-2210-7812 로 연락 주세요." };
 
 type Body = {
   name?: string; contact?: string; brand?: string; service?: string; message?: string;
